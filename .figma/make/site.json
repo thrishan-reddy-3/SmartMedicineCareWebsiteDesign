@@ -1,0 +1,10 @@
+{
+  "description": "An intelligent healthcare assistant for elderly users that ensures timely medicine intake, alerts caregivers of missed doses, and tracks health with easy-to-use features.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
